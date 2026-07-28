@@ -1,5 +1,7 @@
 # NEXACHAIN AI - MERN Stack Investment & Referral Platform
 
+**GitHub Repository**: [https://github.com/sahilsethi003/nexachain-investment-referral-system](https://github.com/sahilsethi003/nexachain-investment-referral-system)
+
 A complete production-grade MERN stack application built for NEXACHAIN AI featuring database schema design, REST APIs, automated daily ROI processing, 5-tier level referral income distribution, and a React Dashboard UI.
 
 ---
